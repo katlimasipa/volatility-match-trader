@@ -3545,8 +3545,8 @@ function TradeTerminal() {
         style={{ paddingTop: "max(env(safe-area-inset-top, 0px), 0.625rem)" }}
         className={`border-b px-3 sm:px-6 pb-2.5 sm:pb-3 transition-colors sticky top-0 z-30 ${
           isDark
-            ? "border-zinc-900 bg-zinc-950/95 backdrop-blur-md"
-            : "border-slate-200 bg-white/95 backdrop-blur-md"
+            ? "border-zinc-900 bg-zinc-950"
+            : "border-slate-200 bg-white"
         }`}
       >
         <div className="mx-auto flex max-w-[1560px] flex-wrap items-center justify-between gap-2 sm:gap-4">
